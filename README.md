@@ -1,4 +1,9 @@
-# 901-percent-milk.github.io
+# Jeremy Brown
+
+CONTACT INFORMATION
+
+Phone: (306) 281-7395 - E-Mail: greenlink010@gmail.com
+
 ABOUT ME
 
 My name is Jeremy Brown, I am a student in the Computer Systems Technology program at the Saskatchewan Polytechnic in Saskatoon and I have a passion for programming and creating new things. 
@@ -9,7 +14,13 @@ The world moves forward through innovation, and retreads old ground through expl
 
 SKILLS
 
-I am experienced in a variety of coding languages (including C#, java, JavaScript, and more!) and environments (including JetBrains IntelliJ, VS Code, and Visual Studio 2022). I have worked with data structures including linked lists, self-balancing binary trees, and chaining and open-addressing hash tables, and worked alongside teams of other students to create various programs including making a website for miscellaneous dice games while communicating with clients and adapting to new requirements, and a website for a cafe/bakery with custom orders and user blogs/reviews.
+I am experienced in a variety of coding languages (including C#, java, JavaScript, and more!) and environments (including JetBrains IntelliJ, VS Code, and Visual Studio 2022). I have worked with data structures including linked lists, self-balancing binary trees, and chaining and open-addressing hash table. I have also worked alongside teams of other students to create various programs including making a website for miscellaneous dice games while communicating with clients and adapting to new requirements, and a website for a cafe/bakery with custom orders and user blogs/reviews. One final thing I accomplished was a solo project to create a mobile application, I developed a simple game in Android Studio using java where a user can assemble an army of unique monsters to win battles with specific goals to achieve
 
 PROJECTS
+
+//insert dice games project here
+
+//insert bakery project here
+
+//insert monster army here
 
