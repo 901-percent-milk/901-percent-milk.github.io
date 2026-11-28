@@ -9,7 +9,7 @@ The world moves forward through innovation, and retreads old ground through expl
 
 SKILLS
 
-
+I am experienced in a variety of coding languages (including C#, java, JavaScript, and more!) and environments (including JetBrains IntelliJ, VS Code, and Visual Studio 2022). I have worked with data structures including linked lists, self-balancing binary trees, and chaining and open-addressing hash tables, and worked alongside teams of other students to create various programs including making a website for miscellaneous dice games while communicating with clients and adapting to new requirements, and a website for a cafe/bakery with custom orders and user blogs/reviews.
 
 PROJECTS
 
