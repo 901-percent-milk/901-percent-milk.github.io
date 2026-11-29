@@ -16,11 +16,14 @@ SKILLS
 
 I am experienced in a variety of coding languages (including C#, java, JavaScript, and more!) and environments (including JetBrains IntelliJ, VS Code, and Visual Studio 2022). I have worked with data structures including linked lists, self-balancing binary trees, and chaining and open-addressing hash table. I have also worked in teams with other students to create various programs while communicating with clients and adapting to new requirements through iteration.
 
-PROJECTS
+DICE GAME PROJECT
 
-My first proper project was part of a six-week class about the project development process, where students were put into teams to make a website for playing various dice games featuring user accounts, leaderboards, and administrator controls.
+My first proper project was part of a six-week class about the project development process, where students were put into teams to make a website for playing various dice games featuring user accounts, leaderboards, and administrator controls. The purpose was to introduce us, as students, to the development process, client communications and meetings, programming in a pilot-copilot system, proper testing, and the iterative cycle of releases. I developed the system for logging in and registering user accounts in the first release, and then implemented functionality for the Craps game page. The most valuable thing that came from the project was the experience I gained in the project planning stages and client communications.
 
-//insert bakery project here
+BAKERY/CAFE WEBSITE
 
-//insert monster army here
+This project was for a web applications class, and while it was in teams, the onus was largely on the individual, with some dependency required on other team members' entities. The project goal was demonstrate our understanding of web app development by developing a site for a bakery or cafe, that focused on developing entities, and interacting with them in a database. After the project was finished, we would present it to an experienced developer and demonstrate the application while explaining our design decisions. For my part, I created the User entity, the login/register page, authentication functionality, and the user profile page featuring the user's order history.
 
+MONSTER ARMY MOBILE APP
+
+As part of an android app development class, I had to create my own app to demonstrate my understanding of mobile app development using a flexible set of requirements. I came up with the idea to make a small game built around assembling an army of monsters with unique characteristics to defeat an opposing army. I used fragments and tabbed navigation to create selectors for the monsters to use in the army, the game's instructions, and the battle menu. The end result was a game that would present the user with a battle scenario where specific traits would be more valuable and add more points to the users army.
